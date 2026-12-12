@@ -45,7 +45,7 @@ let countdownInterval = setInterval(() => {
   if (timeLeft <= 0) {
     clearInterval(countdownInterval);
     // Trigger redirect logic
-    window.location.href = "https://denzilrdz.qzz.io/?ref=oldportfolio";
+    window.location.href = "https://denzilrodrigues.dev/?ref=oldportfolio";
   }
 }, 1000);
 
